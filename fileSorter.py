@@ -15,7 +15,7 @@ type = {
 }
 
 def get_path():
-    path = input("Podaj ścieżkę do folderu: ")
+    path = input("Enter the path to the folder:  ")
     return path
 
 
